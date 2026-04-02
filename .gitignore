@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/document_qa.db
+*.sqlite3
+*.db
